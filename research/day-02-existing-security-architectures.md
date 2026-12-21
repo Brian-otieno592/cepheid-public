@@ -616,8 +616,8 @@ https://slsa.dev/spec/
 https://www.cisa.gov/resources-tools/resources/2025-minimum-elements-software-bill-materials-sbom
 
 **S15.** CISA and international partners, *2026 Minimum Elements for a Software Bill of Materials* (29 July 2026).  
-https://www.cisa.gov/sites/default/files/2025-08/2025_CISA_SBOM_Minimum_Elements.pdf  
-Note: the 2026 release announcement is available at https://content.govdelivery.com/accounts/USDHSCISA/bulletins/422a7eb. Verify the linked document version; do not cite the 2025 PDF as though it were the 2026 edition.
+https://content.govdelivery.com/accounts/USDHSCISA/bulletins/422a7eb  
+Note: this is the 2026 release announcement. Verify the final linked document and publication metadata before treating it as a normative baseline.
 
 **S16.** ISO/IEC, *ISO/IEC 5962:2026 — Information technology — SPDX Specification V3.0* (1 December 2026).  
 https://webstore.iec.ch/en/publication/118344
