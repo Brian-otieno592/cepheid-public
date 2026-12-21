@@ -31,6 +31,13 @@ These are research domains, not claims that all are equally mature or share iden
 
 ## Research programme
 
+**Current progress:**
+- [Day 1 — The Emerging Cybersecurity Frontier](research/day-01-emerging-cybersecurity-frontier.md)
+- [Day 2 — Existing Security and Trust Architectures](research/day-02-existing-security-architectures.md)
+- [Day 2 evidence register](evidence/day-02-architecture-sources.md)
+- [Open research questions](questions/open-research-questions.md)
+
+
 The programme proceeds in stages:
 1. **Emerging cybersecurity frontier:** establish the problem, technology landscape, attack surfaces and security requirements.
 2. **Existing security and trust architectures:** critically examine current approaches, their assumptions, strengths and limitations.
