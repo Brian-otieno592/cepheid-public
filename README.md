@@ -6,9 +6,9 @@ Cepheid is an independent, research-first initiative investigating how technolog
 
 ## Research position
 
-We do not assume that every emerging security problem is fundamentally a trust problem, nor that one universal architecture can solve it. We begin with the technologies, their actual attack surfaces, threat models, failure modes and security requirements. Shared principles or infrastructure will be proposed only where evidence supports them.
+This research will not assume that every emerging security problem is fundamentally a trust problem, nor that one universal architecture can solve it. It begins with the technologies, their actual attack surfaces, threat models, failure modes and security requirements. Shared principles or infrastructure will be proposed only where evidence supports them.
 
-Our work distinguishes:
+The research distinguishes:
 - **Established findings** — supported by strong evidence or mature consensus.
 - **Deployed practices and standards** — controls or frameworks in real-world use.
 - **Published proposals** — ideas described in research or technical proposals but not necessarily validated at scale.
